@@ -1,0 +1,55 @@
+@import "./global";
+
+/* Committee.scss */
+.committee-section {
+  padding: 4rem 1rem;
+  background: #fff;
+  color: #333;
+
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  h2 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: $color-primary;
+  }
+
+  .member-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  .member-card {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+
+    &.featured {
+      background: $color-primary;
+      color: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      img {
+        border: 2px solid #fff;
+      }
+    }
+
+    img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 0.5rem;
+    }
+
+    h3 {
+      margin: 0.5rem 0 0.25rem;
+    }
+  }
+}

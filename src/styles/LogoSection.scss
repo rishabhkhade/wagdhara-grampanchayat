@@ -1,0 +1,18 @@
+@import "./global";
+
+/* LogoSection.scss */
+.logo-section {
+  padding: 2rem 1rem;
+  background: #fff;
+  text-align: center;
+
+  .container {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  img {
+    max-width: 50%;
+    height: auto;
+  }
+}

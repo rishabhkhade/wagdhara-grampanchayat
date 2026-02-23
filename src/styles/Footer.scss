@@ -1,0 +1,46 @@
+@import "./global";
+
+/* Footer.scss */
+.footer {
+  background: #001f3f;
+  color: #fff;
+  padding: 2rem 1rem;
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+
+    .col {
+      h4 {
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        li {
+          margin: 0.5rem 0;
+          a {
+            color: #fff;
+            text-decoration: none;
+            &:hover { text-decoration: underline; }
+          }
+        }
+      }
+      p { margin: 0.3rem 0; }
+    }
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+  }
+}
